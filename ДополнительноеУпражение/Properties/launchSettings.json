@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ДополнительноеУпражение": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

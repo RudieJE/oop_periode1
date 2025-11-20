@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Graafschap College": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

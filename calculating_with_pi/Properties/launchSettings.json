@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "calculating_with_pi": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

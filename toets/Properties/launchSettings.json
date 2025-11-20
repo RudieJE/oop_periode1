@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "toets": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

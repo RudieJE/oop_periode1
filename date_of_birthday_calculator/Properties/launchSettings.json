@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "date_of_birth_calculator": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

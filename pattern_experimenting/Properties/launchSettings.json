@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "pattern_experimenting": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
