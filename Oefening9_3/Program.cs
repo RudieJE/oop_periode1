@@ -1,6 +1,6 @@
 using System;
 
-namespace Oefening9_3
+namespace Oefening_3
 {
     class Program
     {

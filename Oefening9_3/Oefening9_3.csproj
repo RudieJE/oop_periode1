@@ -5,4 +5,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="periode1/Oefening9_2/Oefening9_2.csproj" />
+  </ItemGroup>
 </Project>
