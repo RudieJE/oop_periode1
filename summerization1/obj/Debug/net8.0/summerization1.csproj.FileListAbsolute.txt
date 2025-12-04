@@ -1,0 +1,15 @@
+C:\Users\Rudie\CSharpOefeningen\periode1\summerization1\bin\Debug\net8.0\summerization1.exe
+C:\Users\Rudie\CSharpOefeningen\periode1\summerization1\bin\Debug\net8.0\summerization1.deps.json
+C:\Users\Rudie\CSharpOefeningen\periode1\summerization1\bin\Debug\net8.0\summerization1.runtimeconfig.json
+C:\Users\Rudie\CSharpOefeningen\periode1\summerization1\bin\Debug\net8.0\summerization1.dll
+C:\Users\Rudie\CSharpOefeningen\periode1\summerization1\bin\Debug\net8.0\summerization1.pdb
+C:\Users\Rudie\CSharpOefeningen\periode1\summerization1\obj\Debug\net8.0\summerization1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rudie\CSharpOefeningen\periode1\summerization1\obj\Debug\net8.0\summerization1.AssemblyInfoInputs.cache
+C:\Users\Rudie\CSharpOefeningen\periode1\summerization1\obj\Debug\net8.0\summerization1.AssemblyInfo.cs
+C:\Users\Rudie\CSharpOefeningen\periode1\summerization1\obj\Debug\net8.0\summerization1.csproj.CoreCompileInputs.cache
+C:\Users\Rudie\CSharpOefeningen\periode1\summerization1\obj\Debug\net8.0\summerization1.sourcelink.json
+C:\Users\Rudie\CSharpOefeningen\periode1\summerization1\obj\Debug\net8.0\summerization1.dll
+C:\Users\Rudie\CSharpOefeningen\periode1\summerization1\obj\Debug\net8.0\refint\summerization1.dll
+C:\Users\Rudie\CSharpOefeningen\periode1\summerization1\obj\Debug\net8.0\summerization1.pdb
+C:\Users\Rudie\CSharpOefeningen\periode1\summerization1\obj\Debug\net8.0\summerization1.genruntimeconfig.cache
+C:\Users\Rudie\CSharpOefeningen\periode1\summerization1\obj\Debug\net8.0\ref\summerization1.dll

@@ -1,0 +1,15 @@
+C:\Users\Rudie\CSharpOefeningen\periode1\pattern_experimenting\bin\Debug\net8.0\console_pattern_experimenting.exe
+C:\Users\Rudie\CSharpOefeningen\periode1\pattern_experimenting\bin\Debug\net8.0\console_pattern_experimenting.deps.json
+C:\Users\Rudie\CSharpOefeningen\periode1\pattern_experimenting\bin\Debug\net8.0\console_pattern_experimenting.runtimeconfig.json
+C:\Users\Rudie\CSharpOefeningen\periode1\pattern_experimenting\bin\Debug\net8.0\console_pattern_experimenting.dll
+C:\Users\Rudie\CSharpOefeningen\periode1\pattern_experimenting\bin\Debug\net8.0\console_pattern_experimenting.pdb
+C:\Users\Rudie\CSharpOefeningen\periode1\pattern_experimenting\obj\Debug\net8.0\console_pattern_experimenting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rudie\CSharpOefeningen\periode1\pattern_experimenting\obj\Debug\net8.0\console_pattern_experimenting.AssemblyInfoInputs.cache
+C:\Users\Rudie\CSharpOefeningen\periode1\pattern_experimenting\obj\Debug\net8.0\console_pattern_experimenting.AssemblyInfo.cs
+C:\Users\Rudie\CSharpOefeningen\periode1\pattern_experimenting\obj\Debug\net8.0\console_pattern_experimenting.csproj.CoreCompileInputs.cache
+C:\Users\Rudie\CSharpOefeningen\periode1\pattern_experimenting\obj\Debug\net8.0\console_pattern_experimenting.sourcelink.json
+C:\Users\Rudie\CSharpOefeningen\periode1\pattern_experimenting\obj\Debug\net8.0\console_pattern_experimenting.dll
+C:\Users\Rudie\CSharpOefeningen\periode1\pattern_experimenting\obj\Debug\net8.0\refint\console_pattern_experimenting.dll
+C:\Users\Rudie\CSharpOefeningen\periode1\pattern_experimenting\obj\Debug\net8.0\console_pattern_experimenting.pdb
+C:\Users\Rudie\CSharpOefeningen\periode1\pattern_experimenting\obj\Debug\net8.0\console_pattern_experimenting.genruntimeconfig.cache
+C:\Users\Rudie\CSharpOefeningen\periode1\pattern_experimenting\obj\Debug\net8.0\ref\console_pattern_experimenting.dll

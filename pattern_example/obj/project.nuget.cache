@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "26Aaza5iy4s=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Rudie\\object_oriented_programming\\oop_periode1\\pattern_example\\console_pattern_example.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Rudie\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}

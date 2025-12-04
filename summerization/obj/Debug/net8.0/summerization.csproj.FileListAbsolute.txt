@@ -1,0 +1,5 @@
+C:\Users\Rudie\CSharpOefeningen\periode1\summerization\obj\Debug\net8.0\summerization.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rudie\CSharpOefeningen\periode1\summerization\obj\Debug\net8.0\summerization.AssemblyInfoInputs.cache
+C:\Users\Rudie\CSharpOefeningen\periode1\summerization\obj\Debug\net8.0\summerization.AssemblyInfo.cs
+C:\Users\Rudie\CSharpOefeningen\periode1\summerization\obj\Debug\net8.0\summerization.csproj.CoreCompileInputs.cache
+C:\Users\Rudie\CSharpOefeningen\periode1\summerization\obj\Debug\net8.0\summerization.sourcelink.json

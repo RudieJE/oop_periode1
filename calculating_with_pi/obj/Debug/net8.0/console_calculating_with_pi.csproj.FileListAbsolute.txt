@@ -1,0 +1,15 @@
+C:\Users\Rudie\CSharpOefeningen\periode1\calculating_with_pi\bin\Debug\net8.0\console_calculating_with_pi.exe
+C:\Users\Rudie\CSharpOefeningen\periode1\calculating_with_pi\bin\Debug\net8.0\console_calculating_with_pi.deps.json
+C:\Users\Rudie\CSharpOefeningen\periode1\calculating_with_pi\bin\Debug\net8.0\console_calculating_with_pi.runtimeconfig.json
+C:\Users\Rudie\CSharpOefeningen\periode1\calculating_with_pi\bin\Debug\net8.0\console_calculating_with_pi.dll
+C:\Users\Rudie\CSharpOefeningen\periode1\calculating_with_pi\bin\Debug\net8.0\console_calculating_with_pi.pdb
+C:\Users\Rudie\CSharpOefeningen\periode1\calculating_with_pi\obj\Debug\net8.0\console_calculating_with_pi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rudie\CSharpOefeningen\periode1\calculating_with_pi\obj\Debug\net8.0\console_calculating_with_pi.AssemblyInfoInputs.cache
+C:\Users\Rudie\CSharpOefeningen\periode1\calculating_with_pi\obj\Debug\net8.0\console_calculating_with_pi.AssemblyInfo.cs
+C:\Users\Rudie\CSharpOefeningen\periode1\calculating_with_pi\obj\Debug\net8.0\console_calculating_with_pi.csproj.CoreCompileInputs.cache
+C:\Users\Rudie\CSharpOefeningen\periode1\calculating_with_pi\obj\Debug\net8.0\console_calculating_with_pi.sourcelink.json
+C:\Users\Rudie\CSharpOefeningen\periode1\calculating_with_pi\obj\Debug\net8.0\console_calculating_with_pi.dll
+C:\Users\Rudie\CSharpOefeningen\periode1\calculating_with_pi\obj\Debug\net8.0\refint\console_calculating_with_pi.dll
+C:\Users\Rudie\CSharpOefeningen\periode1\calculating_with_pi\obj\Debug\net8.0\console_calculating_with_pi.pdb
+C:\Users\Rudie\CSharpOefeningen\periode1\calculating_with_pi\obj\Debug\net8.0\console_calculating_with_pi.genruntimeconfig.cache
+C:\Users\Rudie\CSharpOefeningen\periode1\calculating_with_pi\obj\Debug\net8.0\ref\console_calculating_with_pi.dll

@@ -1,0 +1,15 @@
+C:\Users\Rudie\CSharpOefeningen\periode1\ДополнительноеУпражение\bin\Debug\net8.0\extra_oefening.exe
+C:\Users\Rudie\CSharpOefeningen\periode1\ДополнительноеУпражение\bin\Debug\net8.0\extra_oefening.deps.json
+C:\Users\Rudie\CSharpOefeningen\periode1\ДополнительноеУпражение\bin\Debug\net8.0\extra_oefening.runtimeconfig.json
+C:\Users\Rudie\CSharpOefeningen\periode1\ДополнительноеУпражение\bin\Debug\net8.0\extra_oefening.dll
+C:\Users\Rudie\CSharpOefeningen\periode1\ДополнительноеУпражение\bin\Debug\net8.0\extra_oefening.pdb
+C:\Users\Rudie\CSharpOefeningen\periode1\ДополнительноеУпражение\obj\Debug\net8.0\extra_oefening.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rudie\CSharpOefeningen\periode1\ДополнительноеУпражение\obj\Debug\net8.0\extra_oefening.AssemblyInfoInputs.cache
+C:\Users\Rudie\CSharpOefeningen\periode1\ДополнительноеУпражение\obj\Debug\net8.0\extra_oefening.AssemblyInfo.cs
+C:\Users\Rudie\CSharpOefeningen\periode1\ДополнительноеУпражение\obj\Debug\net8.0\extra_oefening.csproj.CoreCompileInputs.cache
+C:\Users\Rudie\CSharpOefeningen\periode1\ДополнительноеУпражение\obj\Debug\net8.0\extra_oefening.sourcelink.json
+C:\Users\Rudie\CSharpOefeningen\periode1\ДополнительноеУпражение\obj\Debug\net8.0\extra_oefening.dll
+C:\Users\Rudie\CSharpOefeningen\periode1\ДополнительноеУпражение\obj\Debug\net8.0\refint\extra_oefening.dll
+C:\Users\Rudie\CSharpOefeningen\periode1\ДополнительноеУпражение\obj\Debug\net8.0\extra_oefening.pdb
+C:\Users\Rudie\CSharpOefeningen\periode1\ДополнительноеУпражение\obj\Debug\net8.0\extra_oefening.genruntimeconfig.cache
+C:\Users\Rudie\CSharpOefeningen\periode1\ДополнительноеУпражение\obj\Debug\net8.0\ref\extra_oefening.dll

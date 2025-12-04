@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "datatype_maniupulation/1.0.0": {
+        "runtime": {
+          "datatype_maniupulation.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "datatype_maniupulation/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
