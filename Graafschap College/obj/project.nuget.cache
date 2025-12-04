@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "6F0jsaZM5dc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Rudie\\object_oriented_programming\\oop_periode1\\Graafschap College\\4.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Rudie\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}

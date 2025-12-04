@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "XbQyB5TD2Jk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Rudie\\object_oriented_programming\\oop_periode1\\calculating_with_pi\\console_calculating_with_pi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Rudie\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}

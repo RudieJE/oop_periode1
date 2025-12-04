@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "KJFROeS0eRs=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\Rudie\\object_oriented_programming\\oop_periode1\\Oefening9_3\\Oefening9_3.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Unable to find project 'C:\\Users\\Rudie\\object_oriented_programming\\oop_periode1\\Oefening9_3\\periode1\\Oefening9_2\\Oefening9_2.csproj'. Check that the project reference is valid and that the project file exists.",
+      "projectPath": "C:\\Users\\Rudie\\object_oriented_programming\\oop_periode1\\Oefening9_3\\Oefening9_3.csproj",
+      "filePath": "C:\\Users\\Rudie\\object_oriented_programming\\oop_periode1\\Oefening9_3\\Oefening9_3.csproj",
+      "libraryId": "C:\\Users\\Rudie\\object_oriented_programming\\oop_periode1\\Oefening9_3\\periode1\\Oefening9_2\\Oefening9_2.csproj",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    }
+  ]
+}
